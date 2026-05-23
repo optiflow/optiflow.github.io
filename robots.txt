@@ -13,6 +13,7 @@ User-agent: Bytespider
 User-agent: CCBot
 User-agent: Applebot-Extended
 User-agent: *
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Allow: /about_lim_tern_poh/
 Allow: /about_lim_tern_poh/about/
