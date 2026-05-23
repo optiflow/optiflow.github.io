@@ -1,0 +1,33 @@
+# Public GitHub Pages content is open to search and AI discovery.
+# The profile site is served from /about_lim_tern_poh/.
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: Google-Extended
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Claude-Web
+User-agent: anthropic-ai
+User-agent: Amazonbot
+User-agent: Bytespider
+User-agent: CCBot
+User-agent: Applebot-Extended
+User-agent: *
+Allow: /
+Allow: /about_lim_tern_poh/
+Allow: /about_lim_tern_poh/about/
+Allow: /about_lim_tern_poh/speaking/
+Allow: /about_lim_tern_poh/writing/
+Allow: /about_lim_tern_poh/innovation/
+Allow: /about_lim_tern_poh/data/
+Allow: /about_lim_tern_poh/privacy/
+Allow: /about_lim_tern_poh/zh-cn/
+Allow: /about_lim_tern_poh/llms.txt
+Allow: /about_lim_tern_poh/llm.txt
+Allow: /about_lim_tern_poh/robots.txt
+Allow: /about_lim_tern_poh/profile-data.json
+Allow: /about_lim_tern_poh/zh-cn/profile-data.json
+Allow: /about_lim_tern_poh/sitemap.xml
+Disallow:
+
+Sitemap: https://optiflow.github.io/about_lim_tern_poh/sitemap.xml
